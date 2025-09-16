@@ -16,7 +16,7 @@ public class Livro extends Midia {
     @Override
     public String getInformacoes() {
         String mensagem = "Título: " + this.getTitulo();
-        String mensagem += "Autor: " + this.getAutor();
+        mensagem += "Autor: " + this.getAutor();
 
         return mensagem;
     }
